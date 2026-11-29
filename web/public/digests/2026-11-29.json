@@ -1,0 +1,876 @@
+{
+  "date": "2026-11-29",
+  "level": "A2",
+  "spanishVariant": "es-MX",
+  "generatedAt": "2026-11-29T22:36:59.368Z",
+  "stories": [
+    {
+      "id": "2026-11-29-1",
+      "headline": {
+        "es": "Los hutíes dicen que atacaron instalaciones de gas y puerto en Arabia Saudita",
+        "en": "Houthis say they targeted Saudi gas facilities and port"
+      },
+      "source": {
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss"
+      },
+      "sentences": [
+        {
+          "es": "Los hutíes de Yemen afirman que atacaron el puerto de Jeddah y otras instalaciones en Arabia Saudita.",
+          "en": "Yemen's Houthis claim they attacked the port of Jeddah and other facilities in Saudi Arabia.",
+          "words": [
+            {
+              "surface": "hutíes",
+              "lemma": "hutí",
+              "en": "Houthis (Yemeni militant group)"
+            },
+            {
+              "surface": "afirman",
+              "lemma": "afirmar",
+              "en": "claim"
+            },
+            {
+              "surface": "atacaron",
+              "lemma": "atacar",
+              "en": "attacked"
+            },
+            {
+              "surface": "puerto",
+              "lemma": "puerto",
+              "en": "port"
+            },
+            {
+              "surface": "instalaciones",
+              "lemma": "instalación",
+              "en": "facilities"
+            }
+          ]
+        },
+        {
+          "es": "Arabia Saudita no ha confirmado los ataques, pero sus fuerzas dicen que interceptaron tres misiles.",
+          "en": "Saudi Arabia has not confirmed the attacks, but its forces say they intercepted three missiles.",
+          "words": [
+            {
+              "surface": "confirmado",
+              "lemma": "confirmar",
+              "en": "confirmed"
+            },
+            {
+              "surface": "interceptaron",
+              "lemma": "interceptar",
+              "en": "intercepted"
+            },
+            {
+              "surface": "misiles",
+              "lemma": "misil",
+              "en": "missiles"
+            }
+          ]
+        },
+        {
+          "es": "Los hutíes controlan ahora el estrecho de Bab al-Mandab, una zona importante en el Mar Rojo.",
+          "en": "The Houthis now control the Bab al-Mandab strait, an important area in the Red Sea.",
+          "words": [
+            {
+              "surface": "controlan",
+              "lemma": "controlar",
+              "en": "control"
+            },
+            {
+              "surface": "estrecho",
+              "lemma": "estrecho",
+              "en": "strait"
+            },
+            {
+              "surface": "zona",
+              "lemma": "zona",
+              "en": "area"
+            }
+          ]
+        },
+        {
+          "es": "Este control es importante porque Arabia Saudita exporta petróleo por el Mar Rojo.",
+          "en": "This control is important because Saudi Arabia exports oil through the Red Sea.",
+          "words": [
+            {
+              "surface": "exporta",
+              "lemma": "exportar",
+              "en": "exports"
+            },
+            {
+              "surface": "petróleo",
+              "lemma": "petróleo",
+              "en": "oil"
+            }
+          ]
+        },
+        {
+          "es": "Los hutíes lanzan drones y misiles contra ciudades sauditas, y Arabia Saudita responde con ataques aéreos.",
+          "en": "The Houthis launch drones and missiles against Saudi cities, and Saudi Arabia responds with air strikes.",
+          "words": [
+            {
+              "surface": "lanzan",
+              "lemma": "lanzar",
+              "en": "launch"
+            },
+            {
+              "surface": "drones",
+              "lemma": "dron",
+              "en": "drones"
+            },
+            {
+              "surface": "ataques aéreos",
+              "lemma": "ataque aéreo",
+              "en": "air strikes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-2",
+      "headline": {
+        "es": "Tormentas afectarán viajes cuando millones regresan después de Acción de Gracias",
+        "en": "Storms expected to affect travel as millions head home after Thanksgiving"
+      },
+      "source": {
+        "name": "NPR News",
+        "url": "https://www.npr.org/2026/11/29/nx-s1-6057169/storms-post-thanksgiving-holiday-travel-weather"
+      },
+      "sentences": [
+        {
+          "es": "Tormentas severas van a afectar viajes en Estados Unidos el domingo y lunes después de Acción de Gracias.",
+          "en": "Severe storms will affect travel in the United States on Sunday and Monday after Thanksgiving.",
+          "words": [
+            {
+              "surface": "Tormentas",
+              "lemma": "tormenta",
+              "en": "storms"
+            },
+            {
+              "surface": "severas",
+              "lemma": "severo",
+              "en": "severe"
+            },
+            {
+              "surface": "afectar",
+              "lemma": "afectar",
+              "en": "affect"
+            }
+          ]
+        },
+        {
+          "es": "Lluvia fuerte se espera en la costa este, desde Florida hasta Maine, y tormentas en el sur.",
+          "en": "Heavy rain is expected on the east coast, from Florida to Maine, and storms in the south.",
+          "words": [
+            {
+              "surface": "Lluvia",
+              "lemma": "lluvia",
+              "en": "rain"
+            },
+            {
+              "surface": "fuerte",
+              "lemma": "fuerte",
+              "en": "heavy"
+            },
+            {
+              "surface": "espera",
+              "lemma": "esperar",
+              "en": "expected"
+            },
+            {
+              "surface": "costa",
+              "lemma": "costa",
+              "en": "coast"
+            }
+          ]
+        },
+        {
+          "es": "En la costa oeste, habrá lluvia, nieve en las montañas, vientos fuertes e inundaciones costeras.",
+          "en": "On the west coast, there will be rain, snow in the mountains, strong winds, and coastal flooding.",
+          "words": [
+            {
+              "surface": "nieve",
+              "lemma": "nieve",
+              "en": "snow"
+            },
+            {
+              "surface": "vientos",
+              "lemma": "viento",
+              "en": "winds"
+            },
+            {
+              "surface": "inundaciones",
+              "lemma": "inundación",
+              "en": "flooding"
+            }
+          ]
+        },
+        {
+          "es": "Más de tres millones de personas van a pasar por los aeropuertos el domingo, un día muy ocupado.",
+          "en": "More than three million people will pass through airports on Sunday, a very busy day.",
+          "words": [
+            {
+              "surface": "millones",
+              "lemma": "millón",
+              "en": "millions"
+            },
+            {
+              "surface": "aeropuertos",
+              "lemma": "aeropuerto",
+              "en": "airports"
+            },
+            {
+              "surface": "ocupado",
+              "lemma": "ocupado",
+              "en": "busy"
+            }
+          ]
+        },
+        {
+          "es": "Más de 1,600 vuelos fueron retrasados y más de 450 fueron cancelados el domingo por la mañana.",
+          "en": "More than 1,600 flights were delayed and more than 450 were cancelled Sunday morning.",
+          "words": [
+            {
+              "surface": "vuelos",
+              "lemma": "vuelo",
+              "en": "flights"
+            },
+            {
+              "surface": "retrasados",
+              "lemma": "retrasado",
+              "en": "delayed"
+            },
+            {
+              "surface": "cancelados",
+              "lemma": "cancelado",
+              "en": "cancelled"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-3",
+      "headline": {
+        "es": "Aficionada de Harry Styles se lesiona al caer de un balcón en concierto",
+        "en": "Harry Styles fan injured after falling from balcony at concert"
+      },
+      "source": {
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss"
+      },
+      "sentences": [
+        {
+          "es": "Una aficionada de Harry Styles cayó de un balcón durante un concierto en Melbourne, Australia, el sábado por la noche.",
+          "en": "A Harry Styles fan fell from a balcony during a concert in Melbourne, Australia, on Saturday night.",
+          "words": [
+            {
+              "surface": "aficionada",
+              "lemma": "aficionada",
+              "en": "fan"
+            },
+            {
+              "surface": "cayó",
+              "lemma": "caer",
+              "en": "fell"
+            },
+            {
+              "surface": "balcón",
+              "lemma": "balcón",
+              "en": "balcony"
+            }
+          ]
+        },
+        {
+          "es": "La joven mujer estaba posando para fotos en la barandilla cuando perdió el equilibrio y cayó varios metros.",
+          "en": "The young woman was posing for photos on the railing when she lost her balance and fell several metres.",
+          "words": [
+            {
+              "surface": "posando",
+              "lemma": "posar",
+              "en": "posing"
+            },
+            {
+              "surface": "barandilla",
+              "lemma": "barandilla",
+              "en": "railing"
+            },
+            {
+              "surface": "equilibrio",
+              "lemma": "equilibrio",
+              "en": "balance"
+            }
+          ]
+        },
+        {
+          "es": "Ella cayó sobre una fila de asientos y muchas personas en el público gritaron y casi se desmayan.",
+          "en": "She fell onto a row of seats and many people in the crowd screamed and nearly fainted.",
+          "words": [
+            {
+              "surface": "fila",
+              "lemma": "fila",
+              "en": "row"
+            },
+            {
+              "surface": "asientos",
+              "lemma": "asiento",
+              "en": "seats"
+            },
+            {
+              "surface": "público",
+              "lemma": "público",
+              "en": "crowd"
+            },
+            {
+              "surface": "gritaron",
+              "lemma": "gritar",
+              "en": "screamed"
+            },
+            {
+              "surface": "desmayan",
+              "lemma": "desmayal",
+              "en": "fainted"
+            }
+          ]
+        },
+        {
+          "es": "Los servicios de emergencia llegaron al lugar a las 23:00 horas del sábado.",
+          "en": "Emergency services arrived at the venue at 23:00 on Saturday.",
+          "words": [
+            {
+              "surface": "servicios",
+              "lemma": "servicio",
+              "en": "services"
+            },
+            {
+              "surface": "emergencia",
+              "lemma": "emergencia",
+              "en": "emergency"
+            },
+            {
+              "surface": "llegaron",
+              "lemma": "llegar",
+              "en": "arrived"
+            }
+          ]
+        },
+        {
+          "es": "La mujer está en condición estable con lesiones en el cuerpo superior e inferior.",
+          "en": "The woman is in stable condition with upper and lower body injuries.",
+          "words": [
+            {
+              "surface": "condición",
+              "lemma": "condición",
+              "en": "condition"
+            },
+            {
+              "surface": "estable",
+              "lemma": "estable",
+              "en": "stable"
+            },
+            {
+              "surface": "lesiones",
+              "lemma": "lesión",
+              "en": "injuries"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-4",
+      "headline": {
+        "es": "College Board dice que hackers usaron inteligencia artificial para acceder a cuentas de estudiantes",
+        "en": "College Board says hackers used AI to access student accounts"
+      },
+      "source": {
+        "name": "NPR News",
+        "url": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts"
+      },
+      "sentences": [
+        {
+          "es": "Hackers entraron en los sistemas del College Board que usan estudiantes para crear cuentas y solicitar ayuda financiera.",
+          "en": "Hackers got into College Board systems that students use to create accounts and apply for financial aid.",
+          "words": [
+            {
+              "surface": "Hackers",
+              "lemma": "hacker",
+              "en": "hackers"
+            },
+            {
+              "surface": "entraron",
+              "lemma": "entrar",
+              "en": "got into"
+            },
+            {
+              "surface": "sistemas",
+              "lemma": "sistema",
+              "en": "systems"
+            },
+            {
+              "surface": "cuentas",
+              "lemma": "cuenta",
+              "en": "accounts"
+            },
+            {
+              "surface": "solicitar",
+              "lemma": "solicitar",
+              "en": "apply for"
+            },
+            {
+              "surface": "ayuda",
+              "lemma": "ayuda",
+              "en": "aid"
+            },
+            {
+              "surface": "financiera",
+              "lemma": "financiero",
+              "en": "financial"
+            }
+          ]
+        },
+        {
+          "es": "Los hackers pudieron acceder a información básica como nombres y direcciones de correo electrónico de algunos usuarios.",
+          "en": "The hackers were able to access basic information like names and email addresses of some users.",
+          "words": [
+            {
+              "surface": "pudieron",
+              "lemma": "poder",
+              "en": "were able to"
+            },
+            {
+              "surface": "acceder",
+              "lemma": "acceder",
+              "en": "access"
+            },
+            {
+              "surface": "información",
+              "lemma": "información",
+              "en": "information"
+            },
+            {
+              "surface": "básica",
+              "lemma": "básico",
+              "en": "basic"
+            },
+            {
+              "surface": "direcciones",
+              "lemma": "dirección",
+              "en": "addresses"
+            },
+            {
+              "surface": "correo electrónico",
+              "lemma": "correo electrónico",
+              "en": "email"
+            }
+          ]
+        },
+        {
+          "es": "El College Board cree que inteligencia artificial ayudó a los hackers a hacer el ataque.",
+          "en": "The College Board believes artificial intelligence helped the hackers carry out the attack.",
+          "words": [
+            {
+              "surface": "cree",
+              "lemma": "creer",
+              "en": "believes"
+            },
+            {
+              "surface": "inteligencia",
+              "lemma": "inteligencia",
+              "en": "intelligence"
+            },
+            {
+              "surface": "artificial",
+              "lemma": "artificial",
+              "en": "artificial"
+            },
+            {
+              "surface": "ayudó",
+              "lemma": "ayudar",
+              "en": "helped"
+            },
+            {
+              "surface": "ataque",
+              "lemma": "ataque",
+              "en": "attack"
+            }
+          ]
+        },
+        {
+          "es": "El College Board tomó la forma de solicitud de ayuda financiera fuera de línea durante las últimas semanas de solicitudes.",
+          "en": "The College Board took the financial aid application form offline during the final weeks of applications.",
+          "words": [
+            {
+              "surface": "tomó",
+              "lemma": "tomar",
+              "en": "took"
+            },
+            {
+              "surface": "forma",
+              "lemma": "forma",
+              "en": "form"
+            },
+            {
+              "surface": "solicitud",
+              "lemma": "solicitud",
+              "en": "application"
+            },
+            {
+              "surface": "fuera de línea",
+              "lemma": "fuera de línea",
+              "en": "offline"
+            }
+          ]
+        },
+        {
+          "es": "La organización dice que no hay evidencia de que calificaciones de pruebas fueron accedidas sin autorización.",
+          "en": "The organization says there is no evidence that test scores were improperly accessed.",
+          "words": [
+            {
+              "surface": "evidencia",
+              "lemma": "evidencia",
+              "en": "evidence"
+            },
+            {
+              "surface": "calificaciones",
+              "lemma": "calificación",
+              "en": "scores"
+            },
+            {
+              "surface": "pruebas",
+              "lemma": "prueba",
+              "en": "tests"
+            },
+            {
+              "surface": "accedidas",
+              "lemma": "accedido",
+              "en": "accessed"
+            },
+            {
+              "surface": "autorización",
+              "lemma": "autorización",
+              "en": "authorization"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-5",
+      "headline": {
+        "es": "Aproximadamente 2,000 migrantes llegan a Creta en bote desde el viernes",
+        "en": "About 2,000 migrants arrive in Crete by boat since Friday"
+      },
+      "source": {
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss"
+      },
+      "sentences": [
+        {
+          "es": "Alrededor de 2,000 migrantes llegaron a Creta, la isla más grande de Grecia, en botes pequeños desde el norte de África.",
+          "en": "About 2,000 migrants arrived in Crete, Greece's largest island, in small boats from North Africa.",
+          "words": [
+            {
+              "surface": "Alrededor",
+              "lemma": "alrededor",
+              "en": "about"
+            },
+            {
+              "surface": "migrantes",
+              "lemma": "migrante",
+              "en": "migrants"
+            },
+            {
+              "surface": "llegaron",
+              "lemma": "llegar",
+              "en": "arrived"
+            },
+            {
+              "surface": "Creta",
+              "lemma": "Creta",
+              "en": "Crete"
+            },
+            {
+              "surface": "isla",
+              "lemma": "isla",
+              "en": "island"
+            },
+            {
+              "surface": "botes",
+              "lemma": "bote",
+              "en": "boats"
+            }
+          ]
+        },
+        {
+          "es": "Este fue el flujo más difícil de migrantes que Grecia ha tenido en todo el año, según el ministro de Migración.",
+          "en": "This was the most difficult migrant influx Greece has had all year, according to the Migration Minister.",
+          "words": [
+            {
+              "surface": "flujo",
+              "lemma": "flujo",
+              "en": "influx"
+            },
+            {
+              "surface": "difícil",
+              "lemma": "difícil",
+              "en": "difficult"
+            },
+            {
+              "surface": "ministro",
+              "lemma": "ministro",
+              "en": "minister"
+            },
+            {
+              "surface": "Migración",
+              "lemma": "migración",
+              "en": "migration"
+            }
+          ]
+        },
+        {
+          "es": "Más de 1,000 personas fueron rescatadas de botes cerca de Creta y la isla de Gavdos, donde encontraron dos cuerpos.",
+          "en": "More than 1,000 people were rescued from boats near Crete and the island of Gavdos, where two bodies were found.",
+          "words": [
+            {
+              "surface": "rescatadas",
+              "lemma": "rescatado",
+              "en": "rescued"
+            },
+            {
+              "surface": "cuerpos",
+              "lemma": "cuerpo",
+              "en": "bodies"
+            },
+            {
+              "surface": "encontraron",
+              "lemma": "encontrar",
+              "en": "found"
+            }
+          ]
+        },
+        {
+          "es": "Cientos de migrantes fueron llevados a un gimnasio en Heraklión porque las instalaciones locales estaban llenas.",
+          "en": "Hundreds of migrants were taken to a gymnasium in Heraklion because local facilities were overwhelmed.",
+          "words": [
+            {
+              "surface": "Cientos",
+              "lemma": "ciento",
+              "en": "hundreds"
+            },
+            {
+              "surface": "llevados",
+              "lemma": "llevado",
+              "en": "taken"
+            },
+            {
+              "surface": "gimnasio",
+              "lemma": "gimnasio",
+              "en": "gymnasium"
+            },
+            {
+              "surface": "instalaciones",
+              "lemma": "instalación",
+              "en": "facilities"
+            },
+            {
+              "surface": "llenas",
+              "lemma": "lleno",
+              "en": "overwhelmed"
+            }
+          ]
+        },
+        {
+          "es": "Las autoridades dicen que casi 2,000 migrantes están en el puerto de Heraklión, expuestos al frío y a la lluvia.",
+          "en": "Authorities say nearly 2,000 migrants are at the port of Heraklion, exposed to the cold and rain.",
+          "words": [
+            {
+              "surface": "autoridades",
+              "lemma": "autoridad",
+              "en": "authorities"
+            },
+            {
+              "surface": "puerto",
+              "lemma": "puerto",
+              "en": "port"
+            },
+            {
+              "surface": "expuestos",
+              "lemma": "expuesto",
+              "en": "exposed"
+            },
+            {
+              "surface": "frío",
+              "lemma": "frío",
+              "en": "cold"
+            },
+            {
+              "surface": "lluvia",
+              "lemma": "lluvia",
+              "en": "rain"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-6",
+      "headline": {
+        "es": "Compradores de vacaciones eligen tiendas de segunda mano para ahorrar dinero",
+        "en": "Holiday shoppers are choosing second-hand stores to save money"
+      },
+      "source": {
+        "name": "NPR News",
+        "url": "https://www.npr.org/2026/11/29/nx-s1-6054130/thriftmas-holiday-shoppers-are-choosing-second-hand-stores-to-save-money-this-year"
+      },
+      "sentences": [
+        {
+          "es": "Muchos compradores van a tiendas de segunda mano para encontrar regalos baratos durante las vacaciones de Navidad.",
+          "en": "Many shoppers go to second-hand stores to find cheap gifts during the Christmas holidays.",
+          "words": [
+            {
+              "surface": "compradores",
+              "lemma": "comprador",
+              "en": "shoppers"
+            },
+            {
+              "surface": "tiendas",
+              "lemma": "tienda",
+              "en": "stores"
+            },
+            {
+              "surface": "segunda mano",
+              "lemma": "segunda mano",
+              "en": "second-hand"
+            },
+            {
+              "surface": "regalos",
+              "lemma": "regalo",
+              "en": "gifts"
+            },
+            {
+              "surface": "baratos",
+              "lemma": "barato",
+              "en": "cheap"
+            },
+            {
+              "surface": "vacaciones",
+              "lemma": "vacación",
+              "en": "holidays"
+            },
+            {
+              "surface": "Navidad",
+              "lemma": "Navidad",
+              "en": "Christmas"
+            }
+          ]
+        },
+        {
+          "es": "Comprar cosas usadas es popular porque es económico y también es bueno para el medio ambiente.",
+          "en": "Buying used items is popular because it is economical and also good for the environment.",
+          "words": [
+            {
+              "surface": "Comprar",
+              "lemma": "comprar",
+              "en": "buying"
+            },
+            {
+              "surface": "usadas",
+              "lemma": "usado",
+              "en": "used"
+            },
+            {
+              "surface": "económico",
+              "lemma": "económico",
+              "en": "economical"
+            },
+            {
+              "surface": "medio ambiente",
+              "lemma": "medio ambiente",
+              "en": "environment"
+            }
+          ]
+        },
+        {
+          "es": "Comprar en tiendas de segunda mano es divertido porque nunca sabes qué vas a encontrar, como un tesoro.",
+          "en": "Shopping at second-hand stores is fun because you never know what you will find, like a treasure.",
+          "words": [
+            {
+              "surface": "divertido",
+              "lemma": "divertido",
+              "en": "fun"
+            },
+            {
+              "surface": "nunca",
+              "lemma": "nunca",
+              "en": "never"
+            },
+            {
+              "surface": "sabes",
+              "lemma": "saber",
+              "en": "know"
+            },
+            {
+              "surface": "encontrar",
+              "lemma": "encontrar",
+              "en": "find"
+            },
+            {
+              "surface": "tesoro",
+              "lemma": "tesoro",
+              "en": "treasure"
+            }
+          ]
+        },
+        {
+          "es": "Muchas personas ahora comparten sus compras de segunda mano en redes sociales como TikTok.",
+          "en": "Many people now share their second-hand purchases on social media like TikTok.",
+          "words": [
+            {
+              "surface": "comparten",
+              "lemma": "compartir",
+              "en": "share"
+            },
+            {
+              "surface": "compras",
+              "lemma": "compra",
+              "en": "purchases"
+            },
+            {
+              "surface": "redes sociales",
+              "lemma": "red social",
+              "en": "social media"
+            }
+          ]
+        },
+        {
+          "es": "Regalar algo de segunda mano es una buena idea porque es único y muestra que pensaste en la persona.",
+          "en": "Giving a second-hand gift is a good idea because it is unique and shows you thought about the person.",
+          "words": [
+            {
+              "surface": "Regalar",
+              "lemma": "regalar",
+              "en": "giving"
+            },
+            {
+              "surface": "único",
+              "lemma": "único",
+              "en": "unique"
+            },
+            {
+              "surface": "muestra",
+              "lemma": "mostrar",
+              "en": "shows"
+            },
+            {
+              "surface": "pensaste",
+              "lemma": "pensar",
+              "en": "thought"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
