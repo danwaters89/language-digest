@@ -1,0 +1,589 @@
+{
+  "date": "2026-12-02",
+  "level": "A2",
+  "spanishVariant": "es-MX",
+  "generatedAt": "2026-12-02T13:44:25.498Z",
+  "stories": [
+    {
+      "id": "2026-12-02-1",
+      "headline": {
+        "es": "La fortuna de Warren Buffett irá a organizaciones benéficas",
+        "en": "Warren Buffett's fortune will go to charitable organizations"
+      },
+      "source": {
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss"
+      },
+      "sentences": [
+        {
+          "es": "Warren Buffett murió a los 96 años y dejó una fortuna de aproximadamente 157 mil millones de dólares.",
+          "en": "Warren Buffett died at age 96 and left a fortune of approximately 157 billion dollars.",
+          "words": [
+            {
+              "surface": "fortuna",
+              "lemma": "fortuna",
+              "en": "fortune"
+            }
+          ]
+        },
+        {
+          "es": "Sus tres hijos recibirán menos del uno por ciento de su riqueza total.",
+          "en": "His three children will receive less than one percent of his total wealth.",
+          "words": []
+        },
+        {
+          "es": "Hace veinte años, Buffett prometió dar la mayoría de su dinero a organizaciones benéficas y donó más de 72 mil millones de dólares durante su vida.",
+          "en": "Twenty years ago, Buffett promised to give most of his money to charitable organizations and donated more than 72 billion dollars during his lifetime.",
+          "words": [
+            {
+              "surface": "benéficas",
+              "lemma": "benéfico",
+              "en": "charitable"
+            }
+          ]
+        },
+        {
+          "es": "Buffett vivió una vida simple en la misma casa durante 60 años y comía comida sencilla en restaurantes como McDonald's.",
+          "en": "Buffett lived a simple life in the same house for 60 years and ate simple food at restaurants like McDonald's.",
+          "words": []
+        },
+        {
+          "es": "Su dinero irá a cuatro fundaciones dirigidas por su familia que apoyan educación, seguridad alimentaria, derechos de las mujeres y justicia social.",
+          "en": "His money will go to four foundations run by his family that support education, food security, women's rights, and social justice.",
+          "words": [
+            {
+              "surface": "fundaciones",
+              "lemma": "fundación",
+              "en": "foundations"
+            },
+            {
+              "surface": "seguridad",
+              "lemma": "seguridad",
+              "en": "security"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-2",
+      "headline": {
+        "es": "India aumentará el tamaño del Parlamento y reservará asientos para mujeres",
+        "en": "India will increase Parliament size and reserve seats for women"
+      },
+      "source": {
+        "name": "NPR News",
+        "url": "https://www.npr.org/2026/12/02/g-s1-156571/a-bigger-parliament-redrawn-districts-what-modis-plan-could-mean-for-india"
+      },
+      "sentences": [
+        {
+          "es": "El Parlamento de India crecerá de 543 asientos a aproximadamente 850 asientos en la cámara baja.",
+          "en": "India's Parliament will grow from 543 seats to approximately 850 seats in the lower house.",
+          "words": [
+            {
+              "surface": "Parlamento",
+              "lemma": "parlamento",
+              "en": "parliament"
+            },
+            {
+              "surface": "asientos",
+              "lemma": "asiento",
+              "en": "seats"
+            },
+            {
+              "surface": "cámara",
+              "lemma": "cámara",
+              "en": "chamber"
+            }
+          ]
+        },
+        {
+          "es": "Una tercera parte de los nuevos asientos estarán reservados para mujeres para aumentar su representación política.",
+          "en": "One-third of the new seats will be reserved for women to increase their political representation.",
+          "words": [
+            {
+              "surface": "representación",
+              "lemma": "representación",
+              "en": "representation"
+            }
+          ]
+        },
+        {
+          "es": "El gobierno redibujará los límites de las circunscripciones electorales usando datos de población del año 2011.",
+          "en": "The government will redraw electoral district boundaries using population data from 2011.",
+          "words": [
+            {
+              "surface": "circunscripciones",
+              "lemma": "circunscripción",
+              "en": "districts"
+            },
+            {
+              "surface": "redibujará",
+              "lemma": "redibujar",
+              "en": "will redraw"
+            }
+          ]
+        },
+        {
+          "es": "Los partidos de oposición temen que el gobierno use este cambio para favorecer su propio partido en las elecciones.",
+          "en": "Opposition parties fear that the government will use this change to favor its own party in elections.",
+          "words": [
+            {
+              "surface": "oposición",
+              "lemma": "oposición",
+              "en": "opposition"
+            }
+          ]
+        },
+        {
+          "es": "Actualmente, cada legislador representa a aproximadamente 2.7 millones de personas, lo que es muy alto comparado con otros países.",
+          "en": "Currently, each legislator represents approximately 2.7 million people, which is very high compared to other countries.",
+          "words": [
+            {
+              "surface": "legislador",
+              "lemma": "legislador",
+              "en": "legislator"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-3",
+      "headline": {
+        "es": "California quita el nombre de John Wayne del aeropuerto por comentarios racistas",
+        "en": "California removes John Wayne's name from airport over racist comments"
+      },
+      "source": {
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cqe85ngn8g7mo?at_medium=RSS&at_campaign=rss"
+      },
+      "sentences": [
+        {
+          "es": "Los funcionarios de California votaron para remover el nombre de John Wayne del aeropuerto de Orange County por comentarios racistas que hizo en 1971.",
+          "en": "California officials voted to remove John Wayne's name from Orange County Airport over racist comments he made in 1971.",
+          "words": [
+            {
+              "surface": "funcionarios",
+              "lemma": "funcionario",
+              "en": "officials"
+            },
+            {
+              "surface": "remover",
+              "lemma": "remover",
+              "en": "remove"
+            },
+            {
+              "surface": "racistas",
+              "lemma": "racista",
+              "en": "racist"
+            }
+          ]
+        },
+        {
+          "es": "El aeropuerto volverá a su nombre original, Orange County Airport, después de casi 50 años con el nombre del actor.",
+          "en": "The airport will return to its original name, Orange County Airport, after nearly 50 years with the actor's name.",
+          "words": [
+            {
+              "surface": "volverá",
+              "lemma": "volver",
+              "en": "will return"
+            }
+          ]
+        },
+        {
+          "es": "John Wayne fue un actor famoso de películas del oeste que ganó un premio Óscar en 1969 por su papel en True Grit.",
+          "en": "John Wayne was a famous Western film actor who won an Oscar in 1969 for his role in True Grit.",
+          "words": [
+            {
+              "surface": "oeste",
+              "lemma": "oeste",
+              "en": "western"
+            },
+            {
+              "surface": "premio",
+              "lemma": "premio",
+              "en": "award"
+            }
+          ]
+        },
+        {
+          "es": "El hijo de Wayne expresó decepción por la votación pero dijo que seguirá apoyando a la comunidad y las organizaciones benéficas de su padre.",
+          "en": "Wayne's son expressed disappointment over the vote but said he will continue to support the community and his father's charitable organizations.",
+          "words": [
+            {
+              "surface": "decepción",
+              "lemma": "decepción",
+              "en": "disappointment"
+            },
+            {
+              "surface": "benéficas",
+              "lemma": "benéfico",
+              "en": "charitable"
+            }
+          ]
+        },
+        {
+          "es": "La votación fue 3 a 2, con los demócratas a favor del cambio y los republicanos en contra, llamándolo \"cultura de cancelación\".",
+          "en": "The vote was 3 to 2, with Democrats in favor of the change and Republicans against it, calling it 'cancel culture'.",
+          "words": [
+            {
+              "surface": "demócratas",
+              "lemma": "demócrata",
+              "en": "democrats"
+            },
+            {
+              "surface": "republicanos",
+              "lemma": "republicano",
+              "en": "republicans"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-4",
+      "headline": {
+        "es": "El CEO de Nvidia testifica ante el Congreso sobre chips de IA en China",
+        "en": "Nvidia CEO testifies before Congress about AI chips in China"
+      },
+      "source": {
+        "name": "NPR News",
+        "url": "https://www.npr.org/2026/12/02/g-s1-156566/up-first-newsletter-jensen-huang-california-storms-warren-buffett-senate-majority-leader"
+      },
+      "sentences": [
+        {
+          "es": "El CEO de Nvidia, Jensen Huang, testificó durante casi 12 horas ante líderes del Congreso sobre cómo los chips avanzados de inteligencia artificial llegaron a China.",
+          "en": "Nvidia CEO Jensen Huang testified for nearly 12 hours before congressional leaders about how advanced artificial intelligence chips reached China.",
+          "words": [
+            {
+              "surface": "testificó",
+              "lemma": "testificar",
+              "en": "testified"
+            },
+            {
+              "surface": "inteligencia",
+              "lemma": "inteligencia",
+              "en": "intelligence"
+            },
+            {
+              "surface": "chips",
+              "lemma": "chip",
+              "en": "chips"
+            }
+          ]
+        },
+        {
+          "es": "Huang dijo que no cree que una mujer con la que tuvo una relación sea un agente de inteligencia chino y que nunca compartió información sensible.",
+          "en": "Huang said he does not believe a woman he had an affair with is a Chinese intelligence agent and that he never shared sensitive information.",
+          "words": [
+            {
+              "surface": "agente",
+              "lemma": "agente",
+              "en": "agent"
+            },
+            {
+              "surface": "sensible",
+              "lemma": "sensible",
+              "en": "sensitive"
+            }
+          ]
+        },
+        {
+          "es": "El Congreso está considerando tres proyectos de ley para restringir más la venta de chips y equipos de fabricación de chips a China.",
+          "en": "Congress is considering three bills to further restrict the sale of chips and chipmaking equipment to China.",
+          "words": [
+            {
+              "surface": "proyectos",
+              "lemma": "proyecto",
+              "en": "bills"
+            },
+            {
+              "surface": "restringir",
+              "lemma": "restringir",
+              "en": "restrict"
+            },
+            {
+              "surface": "fabricación",
+              "lemma": "fabricación",
+              "en": "manufacturing"
+            }
+          ]
+        },
+        {
+          "es": "Una tormenta lenta causa inundaciones y deslizamientos de tierra en el sur de California, con rescates en Los Ángeles y Ventura.",
+          "en": "A slow-moving storm is causing floods and mudslides in Southern California, with rescues in Los Angeles and Ventura.",
+          "words": [
+            {
+              "surface": "tormenta",
+              "lemma": "tormenta",
+              "en": "storm"
+            },
+            {
+              "surface": "inundaciones",
+              "lemma": "inundación",
+              "en": "floods"
+            },
+            {
+              "surface": "deslizamientos",
+              "lemma": "deslizamiento",
+              "en": "mudslides"
+            }
+          ]
+        },
+        {
+          "es": "Warren Buffett, conocido como el mejor inversionista del mundo, murió a los 96 años después de transformar Berkshire Hathaway en una de las empresas más grandes del mundo.",
+          "en": "Warren Buffett, known as the world's greatest investor, died at age 96 after transforming Berkshire Hathaway into one of the world's largest companies.",
+          "words": [
+            {
+              "surface": "inversionista",
+              "lemma": "inversionista",
+              "en": "investor"
+            },
+            {
+              "surface": "transformar",
+              "lemma": "transformar",
+              "en": "transform"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-5",
+      "headline": {
+        "es": "Periodista argelina enfrenta cargos por criticar campaña de oración matutina para niños",
+        "en": "Algerian journalist faces charges for criticizing children's dawn prayer campaign"
+      },
+      "source": {
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cq8j4w3xn3k2o?at_medium=RSS&at_campaign=rss"
+      },
+      "sentences": [
+        {
+          "es": "Una periodista argelina enfrenta posibles dos años de cárcel por criticar un movimiento que anima a los niños a asistir a oraciones del amanecer en las mezquitas.",
+          "en": "An Algerian journalist faces possible two years in prison for criticizing a movement that encourages children to attend dawn prayers at mosques.",
+          "words": [
+            {
+              "surface": "periodista",
+              "lemma": "periodista",
+              "en": "journalist"
+            },
+            {
+              "surface": "cárcel",
+              "lemma": "cárcel",
+              "en": "prison"
+            },
+            {
+              "surface": "movimiento",
+              "lemma": "movimiento",
+              "en": "movement"
+            },
+            {
+              "surface": "mezquitas",
+              "lemma": "mezquita",
+              "en": "mosques"
+            }
+          ]
+        },
+        {
+          "es": "La campaña, llamada \"Rijal al-Fajr\" (hombres del amanecer), comenzó en 2022 en Argelia y se ha extendido a otros países musulmanes como Siria, Jordania y Marruecos.",
+          "en": "The campaign, called \"Rijal al-Fajr\" (men of dawn), began in 2022 in Algeria and has spread to other Muslim countries like Syria, Jordan, and Morocco.",
+          "words": [
+            {
+              "surface": "campaña",
+              "lemma": "campaña",
+              "en": "campaign"
+            },
+            {
+              "surface": "extendido",
+              "lemma": "extender",
+              "en": "spread"
+            }
+          ]
+        },
+        {
+          "es": "Los defensores dicen que la campaña fortalecerá la conexión de los niños con el islam y apoyará su educación moral y disciplina religiosa.",
+          "en": "Supporters say the campaign will strengthen children's connection to Islam and support their moral education and religious discipline.",
+          "words": [
+            {
+              "surface": "defensores",
+              "lemma": "defensor",
+              "en": "supporters"
+            },
+            {
+              "surface": "fortalecerá",
+              "lemma": "fortalecer",
+              "en": "will strengthen"
+            },
+            {
+              "surface": "disciplina",
+              "lemma": "disciplina",
+              "en": "discipline"
+            }
+          ]
+        },
+        {
+          "es": "Los críticos advierten que despertar a los niños tan temprano podría afectar su sueño, desempeño escolar y seguridad al viajar a las mezquitas en la oscuridad.",
+          "en": "Critics warn that waking children so early could affect their sleep, school performance, and safety when traveling to mosques in the dark.",
+          "words": [
+            {
+              "surface": "críticos",
+              "lemma": "crítico",
+              "en": "critics"
+            },
+            {
+              "surface": "advierten",
+              "lemma": "advertir",
+              "en": "warn"
+            },
+            {
+              "surface": "desempeño",
+              "lemma": "desempeño",
+              "en": "performance"
+            }
+          ]
+        },
+        {
+          "es": "El caso ha reabierto un debate sobre la libertad de expresión, el islam político y el secularismo en Argelia.",
+          "en": "The case has reopened a debate about freedom of expression, political Islam, and secularism in Algeria.",
+          "words": [
+            {
+              "surface": "reabierto",
+              "lemma": "reabrir",
+              "en": "reopened"
+            },
+            {
+              "surface": "debate",
+              "lemma": "debate",
+              "en": "debate"
+            },
+            {
+              "surface": "secularismo",
+              "lemma": "secularismo",
+              "en": "secularism"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-6",
+      "headline": {
+        "es": "China y Corea del Norte profundizan su cooperación durante visita de estado",
+        "en": "China and North Korea deepen cooperation during state visit"
+      },
+      "source": {
+        "name": "NPR News",
+        "url": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea"
+      },
+      "sentences": [
+        {
+          "es": "El líder de Corea del Norte, Kim Jong Un, realizó su primera visita de estado a China para fortalecer la cooperación entre los dos países.",
+          "en": "North Korean leader Kim Jong Un made his first state visit to China to strengthen cooperation between the two countries.",
+          "words": [
+            {
+              "surface": "visita",
+              "lemma": "visita",
+              "en": "visit"
+            },
+            {
+              "surface": "fortalecer",
+              "lemma": "fortalecer",
+              "en": "strengthen"
+            },
+            {
+              "surface": "cooperación",
+              "lemma": "cooperación",
+              "en": "cooperation"
+            }
+          ]
+        },
+        {
+          "es": "El presidente chino Xi Jinping y Kim Jong Un acordaron mantener intercambios de alto nivel y expandir la cooperación práctica entre sus naciones.",
+          "en": "Chinese President Xi Jinping and Kim Jong Un agreed to maintain high-level exchanges and expand practical cooperation between their nations.",
+          "words": [
+            {
+              "surface": "acordaron",
+              "lemma": "acordar",
+              "en": "agreed"
+            },
+            {
+              "surface": "intercambios",
+              "lemma": "intercambio",
+              "en": "exchanges"
+            }
+          ]
+        },
+        {
+          "es": "Kim llegó a Beijing en tren privado y recibió una ceremonia de bienvenida elaborada antes de reunirse con Xi.",
+          "en": "Kim arrived in Beijing by private train and received an elaborate welcome ceremony before meeting with Xi.",
+          "words": [
+            {
+              "surface": "llegó",
+              "lemma": "llegar",
+              "en": "arrived"
+            },
+            {
+              "surface": "tren",
+              "lemma": "tren",
+              "en": "train"
+            },
+            {
+              "surface": "ceremonia",
+              "lemma": "ceremonia",
+              "en": "ceremony"
+            }
+          ]
+        },
+        {
+          "es": "China ha sido el principal apoyo diplomático y la fuente económica de Corea del Norte durante muchos años.",
+          "en": "China has been North Korea's main diplomatic supporter and economic lifeline for many years.",
+          "words": [
+            {
+              "surface": "apoyo",
+              "lemma": "apoyo",
+              "en": "support"
+            },
+            {
+              "surface": "diplomático",
+              "lemma": "diplomático",
+              "en": "diplomatic"
+            }
+          ]
+        },
+        {
+          "es": "Los expertos esperan que la cooperación entre China y Corea del Norte continúe creciendo en comercio, inversión y turismo.",
+          "en": "Experts expect cooperation between China and North Korea to continue growing in trade, investment, and tourism.",
+          "words": [
+            {
+              "surface": "expertos",
+              "lemma": "experto",
+              "en": "experts"
+            },
+            {
+              "surface": "esperan",
+              "lemma": "esperar",
+              "en": "expect"
+            },
+            {
+              "surface": "comercio",
+              "lemma": "comercio",
+              "en": "trade"
+            },
+            {
+              "surface": "inversión",
+              "lemma": "inversión",
+              "en": "investment"
+            },
+            {
+              "surface": "turismo",
+              "lemma": "turismo",
+              "en": "tourism"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
